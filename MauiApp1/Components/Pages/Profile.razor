@@ -1,0 +1,15 @@
+﻿@page "/profile"
+
+@code {
+    string photoPath = "https://varthana.com/student/wp-content/uploads/2023/11/what-indian-students-expect-from-the-world-after-graduation.jpg"; // or use an online image URL
+    string studentName = "Aryan Basnet";
+    string courseName = ".NET MAUI Hybrid Training";
+    string batchYear = "2025";
+}
+
+<div style="text-align:center;">
+    <img src="@photoPath" alt="Student Photo" style="max-width:200px; border-radius:10px;" />
+    <h2>@studentName</h2>
+    <p><strong>Course:</strong> @courseName</p>
+    <p><strong>Batch Year:</strong> @batchYear</p>
+</div>
